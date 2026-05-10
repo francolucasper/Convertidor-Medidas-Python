@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="dmDGJYh7HDc6r4x3ljuE">
+    <mxGraphModel dx="1414" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-4" edge="1" parent="1" source="IpFNjWJ1z6YhhzbSwrJq-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IpFNjWJ1z6YhhzbSwrJq-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="370" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-6" edge="1" parent="1" source="IpFNjWJ1z6YhhzbSwrJq-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IpFNjWJ1z6YhhzbSwrJq-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-3" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;div&gt;&amp;nbsp; &amp;nbsp;Mostrar mensaje: &quot;Por favor ingresar las&amp;nbsp;&lt;/div&gt;&lt;div&gt;medidas de la pieza del mueble (en cms): &quot;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="335" x="242.5" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-8" edge="1" parent="1" source="IpFNjWJ1z6YhhzbSwrJq-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IpFNjWJ1z6YhhzbSwrJq-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#d5e8d4;strokeColor=#82b366;" value="Convertir medida_en_pulgadas = medida_en_cms / 2.54" vertex="1">
+          <mxGeometry height="100" width="190" x="315" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-10" edge="1" parent="1" source="IpFNjWJ1z6YhhzbSwrJq-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IpFNjWJ1z6YhhzbSwrJq-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-7" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;div&gt;&lt;div&gt;Mostrar mensaje: &quot;Las medidas en pulgadas&amp;nbsp;&lt;/div&gt;&lt;div&gt;de la pieza ingresada son: &quot;, medida_en_pulgadas&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="377.5" x="221.25" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="IpFNjWJ1z6YhhzbSwrJq-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Fin" vertex="1">
+          <mxGeometry height="80" width="80" x="370" y="545" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
